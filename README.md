@@ -15,19 +15,16 @@ Theoretical and commentary papers that have no associated data or code.
 
 ## Commentary
 
-**Seven easy steps to open science.** 
-[DOI](https://doi.org/10.1111/cdep.12383) · [PDF](papers/2020_Cognitive_Demands.pdf)
+**Seven easy steps to open science.** *Zeitschrift für Psychologie*, 2019.
+[DOI](https://doi.org/10.1027/2151-2604/a000387) · [PDF](papers/2019_7Steps_Open_Science.pdf)
 
 **Overemphasizing individual differences and overlooking systemic factors reinforces educational inequality.** *npj Science of Learning*. 2023.
-[DOI](https://doi.org/10.1111/cdep.12383) · [PDF](papers/2020_Cognitive_Demands.pdf)
+[DOI](https://doi.org/10.1038/s41539-023-00164-z) · [PDF](papers/2023_Individual_Differences_Educational_Inequality.pdf)
 
 **Standard EF tasks can still have predictive validity within diverse cultural contexts**. *PNAS*, 2026.
-[DOI](https://doi.org/10.1111/cdep.12383) · [PDF](papers/2020_Cognitive_Demands.pdf)
+[DOI](https://doi.org/10.1073/pnas.2536826123) · [PDF](papers/2026_EF_Diverse_Contexts.pdf)
 
 ## Other
 
-**Seven easy steps to open science.**
-[DOI](https://doi.org/10.1111/cdep.12383) · [PDF](papers/2020_Cognitive_Demands.pdf)
-
 **Children’s willingness to engage cognitive control.** *Advances in Child Development and Behavior*, 2026.
-[DOI](https://doi.org/10.1111/cdep.12383) · [PDF](papers/2020_Cognitive_Demands.pdf)
+[DOI](https://doi.org/10.1016/bs.acdb.2026.07.005) · [PDF](papers/2026_Willingness_Chapter.pdf)
