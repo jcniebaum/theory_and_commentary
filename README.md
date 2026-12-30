@@ -24,7 +24,7 @@ Theoretical and commentary papers that have no associated data or code.
 **Standard EF tasks can still have predictive validity within diverse cultural contexts**. *PNAS*, 2026.
 [DOI](https://doi.org/10.1073/pnas.2536826123) · [PDF](papers/2026_EF_Diverse_Contexts.pdf)
 
-## <img src="https://api.iconify.design/ph/folder-open-duotone.svg?color=%23A78BFA" width="24" alt="Open folder icon"> Other
+## <img src="https://api.iconify.design/ph/folder-open-duotone.svg?color=%23A78BFA" width="24" alt="Open folder icon"> Additional Publications
 
 **Children’s willingness to engage cognitive control.** *Advances in Child Development and Behavior*, 2026.
 [DOI](https://doi.org/10.1016/bs.acdb.2026.07.005) · [PDF](papers/2026_Willingness_Chapter.pdf)
